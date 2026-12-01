@@ -44,6 +44,9 @@ def co_thu_vien(mod: str) -> bool:
 
 def main() -> None:
     """Chạy các kiểm tra và thoát với mã 1 nếu có mục thiếu."""
+    # Windows (cp1252 console) không in được tiếng Việt; ép stdout sang UTF-8.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     print("Kiểm tra môi trường Day 17 · Track 3 — Agent Knowledge Base")
     tot = kiem(f"Python {sys.version_info.major}.{sys.version_info.minor} (cần 3.11+)",
                sys.version_info >= (3, 11), "cài Python 3.11 trở lên (3.10 hết hỗ trợ từ 10/2026)")
