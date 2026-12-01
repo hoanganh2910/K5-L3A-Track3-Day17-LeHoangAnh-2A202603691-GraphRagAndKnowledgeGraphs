@@ -1,0 +1,13 @@
+# secrets
+.env
+# generated: keep only the two files you submit
+out/*
+!out/benchmark.md
+!out/index_costs.json
+data/wiki/*.md
+# python / OS
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

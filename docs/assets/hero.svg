@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Lab Day 17: Agent Knowledge Base — agentic retrieval, wiki và knowledge graph">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1f4b"/><stop offset=".6" stop-color="#3a2f7a"/><stop offset="1" stop-color="#5a46a8"/></linearGradient><radialGradient id="glow" cx=".76" cy=".5" r=".5"><stop offset="0" stop-color="#c9b8ff" stop-opacity=".35"/><stop offset="1" stop-color="#c9b8ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#glow)"/>
+<rect y="312" width="1280" height="8" fill="#f2a541"/>
+<line x1="980" y1="160" x2="1132" y2="160" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="1093" y2="223" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="1004" y2="253" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="908" y2="243" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="848" y2="192" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="853" y2="129" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="904" y2="72" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="1004" y2="68" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="980" y1="160" x2="1081" y2="103" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1132" y1="160" x2="1093" y2="223" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1004" y1="253" x2="908" y2="243" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="848" y1="192" x2="853" y2="129" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="904" y1="72" x2="1004" y2="68" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1081" y1="103" x2="1132" y2="160" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1132" y1="160" x2="1173" y2="99" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="848" y1="192" x2="781" y2="258" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="848" y1="192" x2="738" y2="234" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="848" y1="192" x2="751" y2="159" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="853" y1="129" x2="815" y2="48" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1132" y1="160" x2="1202" y2="116" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1093" y1="223" x2="1142" y2="266" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1132" y1="160" x2="1232" y2="218" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1004" y1="68" x2="1037" y2="43" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1093" y1="223" x2="1134" y2="279" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="853" y1="129" x2="714" y2="129" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1132" y1="160" x2="1191" y2="126" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="908" y1="243" x2="877" y2="263" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<line x1="1081" y1="103" x2="1170" y2="64" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<circle cx="980" cy="160" r="14" fill="#f2a541" fill-opacity=".9"/>
+<circle cx="1132" cy="160" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="1093" cy="223" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="1004" cy="253" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="908" cy="243" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="848" cy="192" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="853" cy="129" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="904" cy="72" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="1004" cy="68" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="1081" cy="103" r="8" fill="#9fd3f3" fill-opacity=".9"/>
+<circle cx="1173" cy="99" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="781" cy="258" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="738" cy="234" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="751" cy="159" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="815" cy="48" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1202" cy="116" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1142" cy="266" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1232" cy="218" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1037" cy="43" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1134" cy="279" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="714" cy="129" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1191" cy="126" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="877" cy="263" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<circle cx="1170" cy="64" r="4.5" fill="#ffffff" fill-opacity=".9"/>
+<text x="72" y="96" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" fill="#f2a541" font-weight="600" letter-spacing="2">AI20K · K5 · DAY 17 · TRACK 3</text>
+<text x="72" y="160" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" fill="#fff" font-weight="700">Agent Knowledge Base</text>
+<text x="72" y="210" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" fill="#e6e0ff">Agentic Retrieval · Compiled Wiki · Knowledge Graph</text>
+<text x="72" y="256" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#c9c2ee">6 hệ thống · 25 câu hỏi · cùng một LLM · đo bằng số liệu</text>
+</svg>

@@ -1,0 +1,8 @@
+# Core (Python >= 3.11; 3.10 reached end of life in October 2026)
+networkx>=3.4
+numpy>=1.26
+pytest>=8.3
+# LLM providers — install only the one you use
+# anthropic          # not needed: kb/llm.py calls the Messages API over plain HTTP
+openai>=2            # needed for LLM_PROVIDER=openai and for optional embeddings (EMBED_MODEL)
+# boto3>=1.35        # only for LLM_PROVIDER=bedrock

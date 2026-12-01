@@ -1,0 +1,105 @@
+---
+url: https://dark-kazansky.github.io/graph-nexus-docs/graph-nexus/installing/using-graph-nexus-with-vue.html
+title: Using Nexus with Vue
+section: installing
+prev: graph-nexus-installing-using-graph-nexus-with-rollup
+next: graph-nexus-installing-using-graph-nexus-with-webpack
+links: graph-nexus-api, graph-nexus-integrations-vue-reference
+symbols: Chart.foreground, Chart.getItem, Chart.load, Graph.neighbours
+---
+# Using Nexus with Vue
+
+## Introduction
+
+This quick start adds an interactive Nexus chart to a Vue app, using the Vue components shipped in the Nexus package. See the Vue Reference for every property and event.
+
+## Requirements
+
+A current Node.js LTS. Check with `node -v`.
+
+## Step 1: Create a Vue app
+
+```
+npm create vue@latest my-app
+cd my-app
+npm install
+```
+
+You don't need any of the optional features for this tutorial.
+
+## Step 2: Add Nexus to the app
+
+Build the Nexus package from the Nexus repository (or use a tarball you were given):
+
+```
+npm run build && npm pack      # -> graph-nexus-1.0.0.tgz
+```
+
+Then, from the `my-app` directory, install it and copy the bundled icons into the app's public folder:
+
+```
+npm install file:./graph-nexus-1.0.0.tgz
+cp -R ./node_modules/graph-nexus/assets/icons ./public/icons
+```
+
+## Step 3: Create a chart
+
+Replace `src/App.vue` with:
+
+```
+<script setup>
+import GraphNexus from 'graph-nexus';
+import { GraphNexusChart } from 'graph-nexus/vue';
+
+GraphNexus.paths({ images: '/' }); // icons/ lives in public/
+
+const data = {
+  type: 'LinkChart',
+  items: [
+    { type: 'node', id: 'p1', t: 'Alice', u: 'icons/person.svg' },
+    { type: 'node', id: 'p2', t: 'Bob', u: 'icons/person.svg' },
+    { type: 'node', id: 'p3', t: 'Carol', u: 'icons/person.svg' },
+    { type: 'node', id: 'b1', t: 'Bank', u: 'icons/money.svg' },
+    { type: 'node', id: 'c1', t: 'Acme Ltd', u: 'icons/building.svg' },
+    { type: 'link', id: 'l1', id1: 'p1', id2: 'b1', a2: true, t: '$1,200' },
+    { type: 'link', id: 'l2', id1: 'p2', id2: 'b1', a2: true, t: '$800' },
+    { type: 'link', id: 'l3', id1: 'b1', id2: 'c1', a2: true, t: '$2,000' },
+    { type: 'link', id: 'l4', id1: 'p3', id2: 'c1' },
+    { type: 'link', id: 'l5', id1: 'p1', id2: 'p2' },
+  ],
+};
+
+let chart = null;
+function onReady(c) {
+  chart = c;
+  chart.layout('organic');
+}
+function onClick({ id }) {
+  if (id && chart.getItem(id)) {
+    const neighbours = chart.graph().neighbours(id).nodes;
+    chart.foreground(node => node.id === id || neighbours.includes(node.id));
+  } else {
+    chart.foreground(() => true);
+  }
+}
+</script>
+
+<template>
+  <div class="chart">
+    <GraphNexusChart :data="data" @ready="onReady" @click="onClick" />
+  </div>
+</template>
+
+<style>
+html, body, #app { margin: 0; height: 100%; }
+.chart { width: 100vw; height: 100vh; }
+</style>
+```
+
+Run `npm run dev`. You should see the network laid out, and you can drag, pan and zoom.
+
+## Step 4: Respond to clicks
+
+Clicking a node now puts it and its neighbours in the foreground; clicking the background restores every item. chart.getItem() checks the clicked id, chart.graph().neighbours() finds connected nodes and chart.foreground() fades the rest.
+
+The chart object passed to the ready handler is the full Chart API, so anything in the API reference can be called on it.

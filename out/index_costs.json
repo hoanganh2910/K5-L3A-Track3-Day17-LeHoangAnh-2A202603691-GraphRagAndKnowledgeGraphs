@@ -1,0 +1,53 @@
+{
+  "wiki": {
+    "pages": 110,
+    "topics": 22,
+    "duplicates": 16,
+    "conflict_lines": 32,
+    "calls": 22,
+    "input_tokens": 66980,
+    "output_tokens": 42091,
+    "llm_seconds": 207.0,
+    "cost_usd": 0.5549
+  },
+  "graph": {
+    "nodes": 1209,
+    "edges": 4668,
+    "node_types": {
+      "Symbol": 266,
+      "Feature": 203,
+      "Option": 163,
+      "Page": 110,
+      "Value": 103,
+      "Component": 88,
+      "Method": 70,
+      "Object": 54,
+      "Library": 50,
+      "Event": 49,
+      "Mode": 42,
+      "Section": 11
+    },
+    "relations": {
+      "MENTIONED_IN": 1370,
+      "RELATED": 912,
+      "MENTIONS": 434,
+      "MEMBER_OF": 415,
+      "LINKS_TO": 347,
+      "REQUIRES": 321,
+      "CONFIGURED_BY": 197,
+      "PART_OF": 188,
+      "IN_SECTION": 110,
+      "NEXT": 95,
+      "DEFAULT_IS": 90,
+      "ALTERNATIVE_TO": 64,
+      "IGNORES": 53,
+      "INCOMPATIBLE_WITH": 47,
+      "REPLACED_BY": 25
+    },
+    "calls": 110,
+    "input_tokens": 140885,
+    "output_tokens": 61494,
+    "llm_seconds": 301.7,
+    "cost_usd": 0.8967
+  }
+}
